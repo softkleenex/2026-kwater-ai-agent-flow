@@ -1,0 +1,782 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="963" height="734" viewBox="0 0 722.33 550.784" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 550.784 
+L 722.33 550.784 
+L 722.33 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.93 415.683432 
+L 711.53 415.683432 
+L 711.53 45.4 
+L 41.93 45.4 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PathCollection_1"/>
+   <g id="PathCollection_2"/>
+   <g id="PathCollection_3"/>
+   <g id="PathCollection_4"/>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_14">
+    <path d="M 170.699231 392.540717 
+L 685.776154 392.540717 
+" clip-path="url(#p718b2f05bd)" style="fill: none; stroke: #6a4ce2; stroke-opacity: 0.35; stroke-width: 6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.93 415.683432 
+L 711.53 415.683432 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="mfe6c7ca2e5" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mfe6c7ca2e5" x="170.699231" y="74.328393" style="fill: #257de0; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #191919" x="178.425385" y="70.001973" transform="rotate(-0 178.425385 70.001973)">Kaggle 커널 완료 알림 32시간 방치</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #666666" x="178.425385" y="83.694813" transform="rotate(-0 178.425385 83.694813)">→ 예상 종료 시각을 main에 등록</text>
+   </g>
+   <g id="PathCollection_6">
+    <defs>
+     <path id="mbb3a9fb8cf" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mbb3a9fb8cf" x="222.206923" y="103.256786" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #191919" x="229.933077" y="98.930367" transform="rotate(-0 229.933077 98.930367)">세션 재시작에 브라우저가 같이 종료</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #666666" x="229.933077" y="112.623206" transform="rotate(-0 229.933077 112.623206)">→ 브라우저를 세션 밖에서 실행</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mfe6c7ca2e5" x="397.333077" y="132.185179" style="fill: #257de0; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #191919" x="405.059231" y="127.85876" transform="rotate(-0 405.059231 127.85876)">대기 루프 알림 놓쳐 GPU 유휴(2회)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #666666" x="405.059231" y="141.551599" transform="rotate(-0 405.059231 141.551599)">→ 큐 끝에 채움 작업</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mbb3a9fb8cf" x="428.237692" y="161.113572" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="420.511538" y="156.787153" transform="rotate(-0 420.511538 156.787153)">상대경로로 1KB 파일 첨부</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="420.511538" y="170.479992" transform="rotate(-0 420.511538 170.479992)">→ 파일명만 받기 + '끊겼' 감시</text>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mbb3a9fb8cf" x="443.69" y="190.041966" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="435.963846" y="185.715546" transform="rotate(-0 435.963846 185.715546)">assets.json kind 누락 → E01</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="435.963846" y="199.408385" transform="rotate(-0 435.963846 199.408385)">→ 최종 ZIP에 zipcheck 필수</text>
+   </g>
+   <g id="PathCollection_10">
+    <defs>
+     <path id="m4b8eaff920" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#m4b8eaff920" x="459.142308" y="218.970359" style="fill: #6a4ce2; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="451.416154" y="214.643939" transform="rotate(-0 451.416154 214.643939)">리더보드 스크레이프 버그 → '60위' 착각</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="451.416154" y="228.336778" transform="rotate(-0 451.416154 228.336778)">→ 새 탭 전체 집계로 교체</text>
+   </g>
+   <g id="PathCollection_11">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mbb3a9fb8cf" x="582.760769" y="247.898752" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="575.034615" y="243.572332" transform="rotate(-0 575.034615 243.572332)">낡은 탭을 읽어 슬롯 2개 유실</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="575.034615" y="257.265172" transform="rotate(-0 575.034615 257.265172)">→ 읽기 전 항상 새로고침</text>
+   </g>
+   <g id="PathCollection_12">
+    <defs>
+     <path id="m563afa7757" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#m563afa7757" x="634.268462" y="276.827145" style="fill: #00b894; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="626.542308" y="272.500725" transform="rotate(-0 626.542308 272.500725)">승인 대기로 슬롯 1개 유실</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="626.542308" y="286.193565" transform="rotate(-0 626.542308 286.193565)">→ 마감 슬롯은 미리 승인</text>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mfe6c7ca2e5" x="665.173077" y="305.755538" style="fill: #257de0; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="657.446923" y="301.429118" transform="rotate(-0 657.446923 301.429118)">DINOv2·SigLIP 재순위 결과 확인 하루 지연</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="657.446923" y="315.121958" transform="rotate(-0 657.446923 315.121958)">→ 종료 시각 기반 확인</text>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#m4b8eaff920" x="685.776154" y="334.683931" style="fill: #6a4ce2; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="678.05" y="330.357512" transform="rotate(-0 678.05 330.357512)">LSO 기반 예측 3.5배 과대(PE)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="678.05" y="344.050351" transform="rotate(-0 678.05 344.050351)">→ 보정은 hybrid로</text>
+   </g>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p718b2f05bd)">
+     <use xlink:href="#mbb3a9fb8cf" x="701.228462" y="363.612324" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #191919" x="693.502308" y="359.285905" transform="rotate(-0 693.502308 359.285905)">업로드 중 파일을 제자리 변환</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="693.502308" y="372.978744" transform="rotate(-0 693.502308 372.978744)">→ lsof 확인 + main 신호</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.6px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #191919" x="428.237692" y="382.428619" transform="rotate(-0 428.237692 382.428619)">문장 작성기 레버 (교사 LoRA · RAG · 8B · 고해상도 · BoN · 캡션): 리더보드 이득 전부 0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 14px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start; fill: #191919" x="41.93" y="23.4" transform="rotate(-0 41.93 23.4)">사고와 교훈: 무엇이 틀렸고 플로우를 어떻게 바꿨나</text>
+   </g>
+   <g id="legend_1">
+    <g id="PathCollection_16">
+     <defs>
+      <path id="me3411a5ca4" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #f47230"/>
+     </defs>
+     <g>
+      <use xlink:href="#me3411a5ca4" x="59.98" y="52.600581" style="fill: #f47230; stroke: #f47230"/>
+     </g>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9.5px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="77.08" y="55.094331" transform="rotate(-0 77.08 55.094331)">업로드·빌드</text>
+    </g>
+    <g id="PathCollection_17">
+     <defs>
+      <path id="mbf22da7d52" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #257de0"/>
+     </defs>
+     <g>
+      <use xlink:href="#mbf22da7d52" x="149.545703" y="52.600581" style="fill: #257de0; stroke: #257de0"/>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9.5px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="166.645703" y="55.094331" transform="rotate(-0 166.645703 55.094331)">알림·확인 지연</text>
+    </g>
+    <g id="PathCollection_18">
+     <defs>
+      <path id="mdfd7239e9a" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #6a4ce2"/>
+     </defs>
+     <g>
+      <use xlink:href="#mdfd7239e9a" x="249.827109" y="52.600581" style="fill: #6a4ce2; stroke: #6a4ce2"/>
+     </g>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 9.5px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="266.927109" y="55.094331" transform="rotate(-0 266.927109 55.094331)">판단 오류</text>
+    </g>
+    <g id="PathCollection_19">
+     <defs>
+      <path id="mefe855bd31" d="M 0 3.872983 
+C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
+C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
+C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
+C 2.012324 -3.464901 1.027127 -3.872983 0 -3.872983 
+C -1.027127 -3.872983 -2.012324 -3.464901 -2.738613 -2.738613 
+C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0 
+C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
+C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
+z
+" style="stroke: #00b894"/>
+     </defs>
+     <g>
+      <use xlink:href="#mefe855bd31" x="330.795313" y="52.600581" style="fill: #00b894; stroke: #00b894"/>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 9.5px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="347.895313" y="55.094331" transform="rotate(-0 347.895313 55.094331)">사람 개입 경계</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 41.93 522.184 
+L 711.53 522.184 
+L 711.53 434.021278 
+L 41.93 434.021278 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 52.231538 522.184 
+L 83.136154 522.184 
+L 83.136154 463.408852 
+L 52.231538 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 103.739231 522.184 
+L 134.643846 522.184 
+L 134.643846 492.796426 
+L 103.739231 492.796426 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 155.246923 522.184 
+L 186.151538 522.184 
+L 186.151538 492.796426 
+L 155.246923 492.796426 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 206.754615 522.184 
+L 237.659231 522.184 
+L 237.659231 463.408852 
+L 206.754615 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 258.262308 522.184 
+L 289.166923 522.184 
+L 289.166923 463.408852 
+L 258.262308 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 309.77 522.184 
+L 340.674615 522.184 
+L 340.674615 463.408852 
+L 309.77 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 361.277692 522.184 
+L 392.182308 522.184 
+L 392.182308 463.408852 
+L 361.277692 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 412.785385 522.184 
+L 443.69 522.184 
+L 443.69 522.184 
+L 412.785385 522.184 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 464.293077 522.184 
+L 495.197692 522.184 
+L 495.197692 463.408852 
+L 464.293077 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 515.800769 522.184 
+L 546.705385 522.184 
+L 546.705385 522.184 
+L 515.800769 522.184 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 567.308462 522.184 
+L 598.213077 522.184 
+L 598.213077 492.796426 
+L 567.308462 492.796426 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 618.816154 522.184 
+L 649.720769 522.184 
+L 649.720769 463.408852 
+L 618.816154 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 670.323846 522.184 
+L 701.228462 522.184 
+L 701.228462 463.408852 
+L 670.323846 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 103.739231 492.796426 
+L 134.643846 492.796426 
+L 134.643846 463.408852 
+L 103.739231 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 155.246923 492.796426 
+L 186.151538 492.796426 
+L 186.151538 463.408852 
+L 155.246923 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 412.785385 522.184 
+L 443.69 522.184 
+L 443.69 463.408852 
+L 412.785385 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 515.800769 522.184 
+L 546.705385 522.184 
+L 546.705385 463.408852 
+L 515.800769 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 567.308462 492.796426 
+L 598.213077 492.796426 
+L 598.213077 463.408852 
+L 567.308462 463.408852 
+z
+" clip-path="url(#pdaa7d8f88d)" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_14">
+     <g id="line2d_15">
+      <defs>
+       <path id="mf416d17a3d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf416d17a3d" x="67.683846" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="67.683846" y="537.284" transform="rotate(-0 67.683846 537.284)">12/01</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="119.191538" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="119.191538" y="537.284" transform="rotate(-0 119.191538 537.284)">12/02</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="170.699231" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="170.699231" y="537.284" transform="rotate(-0 170.699231 537.284)">12/03</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="222.206923" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="222.206923" y="537.284" transform="rotate(-0 222.206923 537.284)">12/04</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="273.714615" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="273.714615" y="537.284" transform="rotate(-0 273.714615 537.284)">12/05</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="325.222308" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="325.222308" y="537.284" transform="rotate(-0 325.222308 537.284)">12/06</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="376.73" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="376.73" y="537.284" transform="rotate(-0 376.73 537.284)">12/07</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="428.237692" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="428.237692" y="537.284" transform="rotate(-0 428.237692 537.284)">12/08</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="479.745385" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="479.745385" y="537.284" transform="rotate(-0 479.745385 537.284)">12/09</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="531.253077" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="531.253077" y="537.284" transform="rotate(-0 531.253077 537.284)">12/10</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="582.760769" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="582.760769" y="537.284" transform="rotate(-0 582.760769 537.284)">12/11</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="634.268462" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="634.268462" y="537.284" transform="rotate(-0 634.268462 537.284)">12/12</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#mf416d17a3d" x="685.776154" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #666666" x="685.776154" y="537.284" transform="rotate(-0 685.776154 537.284)">12/13</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_1">
+     <g id="line2d_28">
+      <defs>
+       <path id="me38b4a66f4" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me38b4a66f4" x="41.93" y="522.184" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 11px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="34.93" y="527.134" transform="rotate(-0 34.93 527.134)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#me38b4a66f4" x="41.93" y="492.796426" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 11px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="34.93" y="497.746426" transform="rotate(-0 34.93 497.746426)">1</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#me38b4a66f4" x="41.93" y="463.408852" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 11px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="34.93" y="468.358852" transform="rotate(-0 34.93 468.358852)">2</text>
+     </g>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 11px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: middle; fill: #191919" x="20.7" y="478.102639" transform="rotate(-90 20.7 478.102639)">하루 2회</text>
+    </g>
+   </g>
+   <g id="patch_23">
+    <path d="M 41.93 522.184 
+L 41.93 434.021278 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 41.93 522.184 
+L 711.53 522.184 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: end; fill: #666666" x="711.53" y="447.245686" transform="rotate(-0 711.53 447.245686)">사용 19 · 유실 7 / 전체 26</text>
+   </g>
+   <g id="legend_2">
+    <g id="patch_25">
+     <path d="M 50.03 450.221278 
+L 68.03 450.221278 
+L 68.03 443.921278 
+L 50.03 443.921278 
+z
+" style="fill: #257de0"/>
+    </g>
+    <g id="text_47">
+     <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="75.23" y="450.221278" transform="rotate(-0 75.23 450.221278)">사용한 슬롯</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 134.521719 450.221278 
+L 152.521719 450.221278 
+L 152.521719 443.921278 
+L 134.521719 443.921278 
+z
+" style="fill: url(#hb9c8573712); stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 9px; font-family: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; text-anchor: start" x="159.721719" y="450.221278" transform="rotate(-0 159.721719 450.221278)">잃은 슬롯</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p718b2f05bd">
+   <rect x="41.93" y="45.4" width="669.6" height="370.283432"/>
+  </clipPath>
+  <clipPath id="pdaa7d8f88d">
+   <rect x="41.93" y="434.021278" width="669.6" height="88.162722"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="hb9c8573712" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #f47230; stroke: #f47230; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>
